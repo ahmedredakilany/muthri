@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مثري | شريكك في التجارة الإلكترونية</title>
+  <meta name="description" content="منصة مثري – الشريك الأول لإطلاق متجرك الإلكتروني في السوق السعودي بكل احترافية وسرعة" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-follower" id="cursorFollower"></div>
+
+<!-- LOADER -->
+<div class="loader" id="loader">
+  <div class="loader-inner">
+    <img src="https://muthri.com/assets/images/logo.webp" alt="مثري" class="loader-logo-img" onerror="this.style.display='none';document.getElementById('loaderFallback').style.display='flex'"/>
+    <div id="loaderFallback" class="loader-logo-fallback" style="display:none">
+      <svg viewBox="0 0 80 80" fill="none"><circle cx="40" cy="40" r="36" stroke="url(#lg1)" stroke-width="3"/><path d="M24 40L34 50L56 28" stroke="url(#lg2)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="lg1" x1="0" y1="0" x2="80" y2="80"><stop offset="0%" stop-color="#00C896"/><stop offset="100%" stop-color="#00875A"/></linearGradient><linearGradient id="lg2" x1="0" y1="0" x2="80" y2="80"><stop offset="0%" stop-color="#FFD700"/><stop offset="100%" stop-color="#FFA500"/></linearGradient></defs></svg>
+    </div>
+    <div class="loader-wordmark">مثري</div>
+    <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+    <p class="loader-tagline">شريكك في التجارة الإلكترونية</p>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">
+      <img src="https://muthri.com/assets/images/logo.webp" alt="مثري" class="logo-img"
+           onerror="this.outerHTML='<span class=\'logo-text-fallback\'>مثري</span>'" />
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#services">الخدمات</a></li>
+      <li><a href="#how">آلية العمل</a></li>
+      <li><a href="#stats">إنجازاتنا</a></li>
+      <li><a href="#pricing">الباقات</a></li>
+      <li><a href="#app">التطبيق</a></li>
+    </ul>
+    <div class="nav-end">
+      <a href="https://wa.me/966555082489" target="_blank" class="btn-whatsapp" title="واتساب">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        <span>واتساب</span>
+      </a>
+      <button class="btn-cta" onclick="openModal()">أنشئ متجرك الآن</button>
+    </div>
+    <button class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-nav" id="mobileNav">
+    <ul>
+      <li><a href="#services">الخدمات</a></li>
+      <li><a href="#how">آلية العمل</a></li>
+      <li><a href="#stats">إنجازاتنا</a></li>
+      <li><a href="#pricing">الباقات</a></li>
+      <li><a href="#app">التطبيق</a></li>
+    </ul>
+    <div class="mobile-nav-actions">
+      <a href="https://wa.me/966555082489" target="_blank" class="btn-whatsapp-full">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        تواصل عبر واتساب
+      </a>
+      <button class="btn-cta btn-cta-full" onclick="openModal()">أنشئ متجرك الآن</button>
+    </div>
+  </div>
+</nav>
+
+<!-- MODAL FORM -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeModal(event)">
+  <div class="modal" id="modal">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div class="modal-header">
+      <img src="https://muthri.com/assets/images/logo.webp" alt="مثري" class="modal-logo"
+           onerror="this.outerHTML='<div class=\'modal-logo-text\'>مثري</div>'" />
+      <h2>أنشئ متجرك الآن</h2>
+      <p>أدخل بياناتك وسيتواصل معك فريقنا خلال ٢٤ ساعة</p>
+    </div>
+    <form class="modal-form" id="modalForm" onsubmit="submitForm(event)">
+      <div class="form-row">
+        <div class="form-group">
+          <label>الاسم الكامل <span>*</span></label>
+          <input type="text" name="name" placeholder="محمد العمري" required />
+        </div>
+        <div class="form-group">
+          <label>رقم الجوال <span>*</span></label>
+          <input type="tel" name="phone" placeholder="05XXXXXXXX" required />
+        </div>
+      </div>
+      <div class="form-group">
+        <label>البريد الإلكتروني <span>*</span></label>
+        <input type="email" name="email" placeholder="example@email.com" required />
+      </div>
+      <div class="form-group">
+        <label>نوع المتجر</label>
+        <select name="type">
+          <option value="">اختر نوع المتجر</option>
+          <option>ملابس وأزياء</option>
+          <option>عطور ومستحضرات</option>
+          <option>إلكترونيات</option>
+          <option>مواد غذائية</option>
+          <option>مجوهرات وإكسسوارات</option>
+          <option>أثاث ومنزل</option>
+          <option>رياضة ولياقة</option>
+          <option>أخرى</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>الباقة المطلوبة</label>
+        <div class="pkg-selector">
+          <label class="pkg-opt"><input type="radio" name="pkg" value="launch" /><span>الانطلاق</span></label>
+          <label class="pkg-opt"><input type="radio" name="pkg" value="growth" checked /><span>النمو ⭐</span></label>
+          <label class="pkg-opt"><input type="radio" name="pkg" value="pro" /><span>الهيمنة</span></label>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>ملاحظات إضافية</label>
+        <textarea name="notes" placeholder="أي تفاصيل إضافية عن متجرك أو متطلباتك..." rows="3"></textarea>
+      </div>
+      <button type="submit" class="form-submit">
+        <span id="submitText">إرسال الطلب</span>
+        <svg viewBox="0 0 24 24" fill="none" width="20"><path d="M5 12H19M12 5L19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <p class="form-privacy">🔒 بياناتك محمية وسرية تماماً</p>
+    </form>
+    <div class="form-success" id="formSuccess" style="display:none">
+      <div class="success-icon">✅</div>
+      <h3>تم الإرسال بنجاح!</h3>
+      <p>شكراً لك! سيتواصل معك فريق مثري خلال ٢٤ ساعة</p>
+      <a href="https://wa.me/966555082489" target="_blank" class="btn-whatsapp-full" style="margin-top:16px">
+        أو تواصل معنا عبر واتساب الآن
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <canvas id="particleCanvas"></canvas>
+  <div class="hero-grid-overlay"></div>
+  <div class="hero-orb orb1"></div>
+  <div class="hero-orb orb2"></div>
+
+  <div class="hero-container">
+    <div class="hero-text">
+      <div class="hero-eyebrow">
+        <span class="eyebrow-dot"></span>
+        الشريك الأول للتجارة الإلكترونية في السعودية
+      </div>
+      <h1 class="hero-title">
+        <span>ابنِ متجرك</span>
+        <span class="ht-gradient">وانطلق نحو</span>
+        <span>النجاح</span>
+      </h1>
+      <p class="hero-sub">
+        نبني متجرك الإلكتروني ونديره ونسوّق له — أنت تركّز على منتجك،
+        <strong>مثري</strong> تتكفّل بالباقي من التصميم حتى أول بيع.
+      </p>
+      <div class="hero-actions">
+        <button class="btn-cta btn-cta-hero" onclick="openModal()">
+          أنشئ متجرك الآن
+          <svg viewBox="0 0 24 24" fill="none" width="18"><path d="M5 12H19M12 5L19 12L12 19" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+        </button>
+        <a href="https://wa.me/966555082489" target="_blank" class="btn-wa-hero">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          تحدث مع مستشارنا
+        </a>
+      </div>
+      <div class="hero-kpis">
+        <div class="kpi"><strong data-count="500">0</strong><span>متجر منشأ</span></div>
+        <div class="kpi-sep"></div>
+        <div class="kpi"><strong data-count="98" data-suffix="%">0</strong><span>رضا العملاء</span></div>
+        <div class="kpi-sep"></div>
+        <div class="kpi"><strong data-count="7" data-suffix=" أيام">0</strong><span>للإطلاق</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-img-wrap">
+        <img src="https://muthri.com/assets/images/imglanding.webp" alt="مثري — منصة التجارة الإلكترونية" class="hero-landing-img" />
+        <div class="hero-img-glow"></div>
+      </div>
+      <div class="hfloat hf1">
+        <svg viewBox="0 0 20 20" fill="#FFD700" width="16"><path d="M10 2L12.4 7.4L18 8.3L14 12.1L14.9 18L10 15.3L5.1 18L6 12.1L2 8.3L7.6 7.4Z"/></svg>
+        تقييم ٥ نجوم
+      </div>
+      <div class="hfloat hf2">🚀 إطلاق خلال ٧ أيام</div>
+      <div class="hfloat hf3">📦 ١٤٢+ طلب هذا الأسبوع</div>
+    </div>
+  </div>
+
+  <div class="hero-scroll">
+    <div class="scroll-mouse"><div class="scroll-dot"></div></div>
+    <span>اكتشف أكثر</span>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-bar">
+  <div class="marquee-run">
+    <span>تجارة إلكترونية</span><em>✦</em>
+    <span>تصميم متاجر</span><em>✦</em>
+    <span>تسويق رقمي</span><em>✦</em>
+    <span>إدارة المنصات</span><em>✦</em>
+    <span>إطلاق سريع</span><em>✦</em>
+    <span>السوق السعودي</span><em>✦</em>
+    <span>دعم متكامل</span><em>✦</em>
+    <span>متاجر احترافية</span><em>✦</em>
+    <span>تجارة إلكترونية</span><em>✦</em>
+    <span>تصميم متاجر</span><em>✦</em>
+    <span>تسويق رقمي</span><em>✦</em>
+    <span>إدارة المنصات</span><em>✦</em>
+    <span>إطلاق سريع</span><em>✦</em>
+    <span>السوق السعودي</span><em>✦</em>
+    <span>دعم متكامل</span><em>✦</em>
+    <span>متاجر احترافية</span><em>✦</em>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-tag">خدماتنا</span>
+      <h2>كل ما تحتاجه في مكان واحد</h2>
+      <p>من أول فكرة حتى أول طلب — مثري معك في كل خطوة</p>
+    </div>
+
+    <div class="services-grid">
+      <div class="svc-card svc-main reveal" style="--d:0s">
+        <div class="svc-icon-wrap">
+          <svg viewBox="0 0 56 56" fill="none" width="52"><rect x="4" y="10" width="48" height="36" rx="8" stroke="url(#sv1)" stroke-width="2"/><path d="M4 20H52" stroke="url(#sv1)" stroke-width="1.5" opacity=".5"/><rect x="12" y="28" width="20" height="3" rx="1.5" fill="url(#sv1)" opacity=".7"/><rect x="12" y="34" width="14" height="3" rx="1.5" fill="url(#sv1)" opacity=".4"/><circle cx="44" cy="15" r="3" fill="url(#sv1)" opacity=".9"/><defs><linearGradient id="sv1" x1="0" y1="0" x2="56" y2="56"><stop offset="0%" stop-color="#00C896"/><stop offset="100%" stop-color="#00875A"/></linearGradient></defs></svg>
+        </div>
+        <h3>تصميم المتجر</h3>
+        <p>تصاميم احترافية مخصصة لهوية علامتك التجارية تجعل متجرك يبرز ويبيع</p>
+        <ul>
+          <li>تصميم متجاوب لجميع الشاشات</li>
+          <li>هوية بصرية متكاملة</li>
+          <li>تجربة مستخدم استثنائية</li>
+          <li>ربط بوابات الدفع السعودية</li>
+        </ul>
+        <button onclick="openModal()" class="svc-link">ابدأ الآن ←</button>
+      </div>
+
+      <div class="svc-card reveal" style="--d:.1s">
+        <div class="svc-icon-wrap">
+          <svg viewBox="0 0 56 56" fill="none" width="48"><path d="M8 42L18 28L26 35L36 20L48 42H8Z" stroke="url(#sv2)" stroke-width="2" stroke-linejoin="round"/><circle cx="44" cy="14" r="8" stroke="url(#sv2)" stroke-width="2"/><path d="M44 10V18M40 14H48" stroke="url(#sv2)" stroke-width="2" stroke-linecap="round"/><defs><linearGradient id="sv2" x1="0" y1="0" x2="56" y2="56"><stop offset="0%" stop-color="#FFD700"/><stop offset="100%" stop-color="#FFA500"/></linearGradient></defs></svg>
+        </div>
+        <h3>التسويق الرقمي</h3>
+        <p>حملات إعلانية مدروسة وإدارة سوشيال ميديا تجلب العملاء المستهدفين</p>
+        <button onclick="openModal()" class="svc-link">تعرّف أكثر ←</button>
+      </div>
+
+      <div class="svc-card reveal" style="--d:.2s">
+        <div class="svc-icon-wrap">
+          <svg viewBox="0 0 56 56" fill="none" width="48"><rect x="6" y="8" width="44" height="40" rx="8" stroke="url(#sv3)" stroke-width="2"/><path d="M16 30L22 24L28 28L34 20L40 26" stroke="url(#sv3)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="20" r="4" stroke="url(#sv3)" stroke-width="2"/><defs><linearGradient id="sv3" x1="0" y1="0" x2="56" y2="56"><stop offset="0%" stop-color="#00C896"/><stop offset="100%" stop-color="#667EEA"/></linearGradient></defs></svg>
+        </div>
+        <h3>تحليلات متقدمة</h3>
+        <p>تقارير مفصّلة عن أداء متجرك لتتخذ قرارات ذكية مبنية على بيانات حقيقية</p>
+        <button onclick="openModal()" class="svc-link">تعرّف أكثر ←</button>
+      </div>
+
+      <div class="svc-card reveal" style="--d:.3s">
+        <div class="svc-icon-wrap">
+          <svg viewBox="0 0 56 56" fill="none" width="48"><rect x="6" y="8" width="44" height="40" rx="8" stroke="url(#sv4)" stroke-width="2"/><path d="M18 28H38M18 20H30M18 36H26" stroke="url(#sv4)" stroke-width="2" stroke-linecap="round"/><defs><linearGradient id="sv4" x1="0" y1="0" x2="56" y2="56"><stop offset="0%" stop-color="#00C896"/><stop offset="100%" stop-color="#00875A"/></linearGradient></defs></svg>
+        </div>
+        <h3>إدارة المنصات</h3>
+        <p>إدارة متكاملة للطلبات والمخزون والعملاء عبر لوحة تحكم ذكية وسهلة</p>
+        <button onclick="openModal()" class="svc-link">تعرّف أكثر ←</button>
+      </div>
+
+      <div class="svc-card reveal" style="--d:.4s">
+        <div class="svc-icon-wrap">
+          <svg viewBox="0 0 56 56" fill="none" width="48"><path d="M28 6L48 16V30C48 41 39.3 50 28 52C16.7 50 8 41 8 30V16L28 6Z" stroke="url(#sv5)" stroke-width="2"/><path d="M20 28L25 33L36 22" stroke="url(#sv5)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="sv5" x1="0" y1="0" x2="56" y2="56"><stop offset="0%" stop-color="#FFD700"/><stop offset="100%" stop-color="#00C896"/></linearGradient></defs></svg>
+        </div>
+        <h3>دعم فني متواصل</h3>
+        <p>فريق دعم متاح ٧ أيام في الأسبوع لضمان استمرارية متجرك بلا انقطاع</p>
+        <button onclick="openModal()" class="svc-link">تعرّف أكثر ←</button>
+      </div>
+
+      <div class="svc-cta reveal" style="--d:.5s">
+        <div class="svc-cta-inner">
+          <h3>جاهز تبدأ؟</h3>
+          <p>استشارتك المجانية على بعد نقرة</p>
+          <button onclick="openModal()" class="btn-cta btn-cta-sm">احجز استشارة</button>
+          <a href="https://wa.me/966555082489" target="_blank" class="wa-mini">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="16"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            واتساب
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how" id="how">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-tag">آلية العمل</span>
+      <h2>من الفكرة إلى الإطلاق في ٤ خطوات</h2>
+    </div>
+    <div class="how-grid">
+      <div class="how-steps">
+        <div class="step reveal" style="--d:0s">
+          <div class="step-n">١</div>
+          <div class="step-body">
+            <h4>التواصل والاستشارة</h4>
+            <p>نستمع لفكرتك، نفهم أهدافك، ونضع خطة عمل واضحة لمتجرك</p>
+          </div>
+        </div>
+        <div class="step reveal" style="--d:.12s">
+          <div class="step-n">٢</div>
+          <div class="step-body">
+            <h4>التصميم والتطوير</h4>
+            <p>نبني متجرك باحترافية كاملة مع ربط بوابات الدفع وخدمات الشحن</p>
+          </div>
+        </div>
+        <div class="step reveal" style="--d:.24s">
+          <div class="step-n">٣</div>
+          <div class="step-body">
+            <h4>المراجعة والتعديل</h4>
+            <p>نعدّل على حسب ملاحظاتك حتى تصل إلى النتيجة المثالية التي تريدها</p>
+          </div>
+        </div>
+        <div class="step reveal" style="--d:.36s">
+          <div class="step-n">٤</div>
+          <div class="step-body">
+            <h4>الإطلاق والمتابعة</h4>
+            <p>نطلق متجرك، نتابع أداءه، ونقدم الدعم المستمر بعد الإطلاق</p>
+          </div>
+        </div>
+      </div>
+      <div class="how-img reveal-r">
+        <img src="https://muthri.com/assets/images/000.webp" alt="آلية عمل مثري" class="how-visual-img" onerror="this.parentElement.style.display='none'" />
+        <div class="how-img-badge">
+          <span>⚡</span>
+          <div>
+            <strong>٧ أيام فقط</strong>
+            <small>للإطلاق</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats" id="stats">
+  <div class="stats-glow"></div>
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat reveal" style="--d:0s">
+        <div class="stat-emoji">🏪</div>
+        <strong class="stat-num" data-count="500" data-suffix="+">0</strong>
+        <span>متجر إلكتروني منشأ</span>
+      </div>
+      <div class="stat reveal" style="--d:.1s">
+        <div class="stat-emoji">⭐</div>
+        <strong class="stat-num" data-count="98" data-suffix="%">0</strong>
+        <span>نسبة رضا العملاء</span>
+      </div>
+      <div class="stat reveal" style="--d:.2s">
+        <div class="stat-emoji">⚡</div>
+        <strong class="stat-num" data-count="7" data-suffix=" أيام">0</strong>
+        <span>متوسط وقت الإطلاق</span>
+      </div>
+      <div class="stat reveal" style="--d:.3s">
+        <div class="stat-emoji">💰</div>
+        <strong class="stat-num" data-count="2" data-prefix="" data-suffix="م+ ر.س">0</strong>
+        <span>مبيعات لعملائنا</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing" id="pricing">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-tag">الباقات</span>
+      <h2>اختر الباقة المناسبة لك</h2>
+      <p>باقات مرنة تناسب كل مرحلة من رحلة نموك</p>
+    </div>
+    <div class="pricing-grid">
+      <div class="p-card reveal" style="--d:0s">
+        <div class="p-tier">الانطلاق</div>
+        <div class="p-price"><sup>ر.س</sup><big>١٩٩٩</big></div>
+        <p class="p-note">دفعة واحدة</p>
+        <ul class="p-list">
+          <li class="on">تصميم متجر احترافي</li>
+          <li class="on">حتى ٥٠ منتج</li>
+          <li class="on">ربط بوابة الدفع</li>
+          <li class="on">تسليم في ٧ أيام</li>
+          <li class="on">دعم لمدة شهر</li>
+          <li class="off">إدارة السوشيال</li>
+          <li class="off">حملات إعلانية</li>
+        </ul>
+        <button onclick="openModal()" class="p-btn p-btn-outline">اختر الباقة</button>
+      </div>
+
+      <div class="p-card p-featured reveal" style="--d:.15s">
+        <div class="p-badge">الأكثر طلباً ⭐</div>
+        <div class="p-tier">النمو</div>
+        <div class="p-price"><sup>ر.س</sup><big>٤٩٩٩</big></div>
+        <p class="p-note">+ ٧٩٩ ر.س / شهرياً</p>
+        <ul class="p-list">
+          <li class="on">كل شيء في الانطلاق</li>
+          <li class="on">منتجات غير محدودة</li>
+          <li class="on">إدارة السوشيال ميديا</li>
+          <li class="on">تقارير أداء شهرية</li>
+          <li class="on">دعم ٧/٧</li>
+          <li class="on">حملة إعلانية</li>
+          <li class="off">استشارة استراتيجية</li>
+        </ul>
+        <button onclick="openModal()" class="p-btn p-btn-primary">اختر الباقة</button>
+      </div>
+
+      <div class="p-card reveal" style="--d:.3s">
+        <div class="p-tier">الهيمنة</div>
+        <div class="p-price"><sup>ر.س</sup><big>٩٩٩٩</big></div>
+        <p class="p-note">+ ١٤٩٩ ر.س / شهرياً</p>
+        <ul class="p-list">
+          <li class="on">كل شيء في النمو</li>
+          <li class="on">تطبيق موبايل</li>
+          <li class="on">استشارة استراتيجية شهرية</li>
+          <li class="on">حملات إعلانية متعددة</li>
+          <li class="on">مدير حساب مخصص</li>
+          <li class="on">تحليلات متقدمة</li>
+          <li class="on">أولوية قصوى في الدعم</li>
+        </ul>
+        <button onclick="openModal()" class="p-btn p-btn-outline">اختر الباقة</button>
+      </div>
+    </div>
+    <p class="pricing-note reveal">
+      💬 غير متأكد؟
+      <a href="https://wa.me/966555082489" target="_blank">تواصل معنا للحصول على استشارة مجانية</a>
+    </p>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="testimonials">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-tag">آراء العملاء</span>
+      <h2>ماذا يقول عملاؤنا</h2>
+    </div>
+    <div class="tslider">
+      <div class="ttrack" id="ttrack">
+        <div class="tcard">
+          <div class="t-stars">⭐⭐⭐⭐⭐</div>
+          <p>مثري غيّرت مفهوم التجارة الإلكترونية عندي. المتجر طلع أحلى من توقعاتي وبدأت أبيع في أقل من أسبوع!</p>
+          <div class="t-author">
+            <div class="t-av" style="background:linear-gradient(135deg,#00C896,#00875A)">ع.م</div>
+            <div><strong>عبدالله المحمد</strong><small>متجر عطور — الرياض</small></div>
+          </div>
+        </div>
+        <div class="tcard">
+          <div class="t-stars">⭐⭐⭐⭐⭐</div>
+          <p>الفريق محترف جداً، استجابة سريعة وتعديلات بدون أي تعقيد. أنصح كل من يريد متجراً احترافياً بمثري.</p>
+          <div class="t-author">
+            <div class="t-av" style="background:linear-gradient(135deg,#FFD700,#FFA500)">ن.ع</div>
+            <div><strong>نورة العتيبي</strong><small>متجر أزياء — جدة</small></div>
+          </div>
+        </div>
+        <div class="tcard">
+          <div class="t-stars">⭐⭐⭐⭐⭐</div>
+          <p>وفّرت وقت ومجهود كبير. مثري تهتم بكل التفاصيل من التصميم للتسليم. الفريق متعاون ومميز جداً 🤝</p>
+          <div class="t-author">
+            <div class="t-av" style="background:linear-gradient(135deg,#667EEA,#764BA2)">خ.س</div>
+            <div><strong>خالد السيف</strong><small>مدير شركة تقنية — الدمام</small></div>
+          </div>
+        </div>
+        <div class="tcard">
+          <div class="t-stars">⭐⭐⭐⭐⭐</div>
+          <p>خياري الأول دائماً مثري! منصة تجمع السهولة والاحترافية. الدعم الفني متوفر في أي وقت.</p>
+          <div class="t-author">
+            <div class="t-av" style="background:linear-gradient(135deg,#00C896,#667EEA)">س.ر</div>
+            <div><strong>سارة الرشيد</strong><small>رائدة أعمال — الرياض</small></div>
+          </div>
+        </div>
+        <div class="tcard">
+          <div class="t-stars">⭐⭐⭐⭐⭐</div>
+          <p>أطلقنا متجرنا في ٦ أيام فقط! جودة التصميم عالية والأسعار مناسبة جداً مقارنة بالقيمة المقدمة.</p>
+          <div class="t-author">
+            <div class="t-av" style="background:linear-gradient(135deg,#FFA500,#00C896)">م.ز</div>
+            <div><strong>محمد الزهراني</strong><small>متجر إلكترونيات — مكة</small></div>
+          </div>
+        </div>
+      </div>
+      <div class="t-dots" id="tDots"></div>
+      <div class="t-btns">
+        <button id="tPrev">→</button>
+        <button id="tNext">←</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- APP SECTION -->
+<section class="app-section" id="app">
+  <div class="container">
+    <div class="app-inner">
+      <div class="app-text reveal">
+        <span class="sec-tag">تطبيق مثري</span>
+        <h2>أدِر متجرك من راحة يدك</h2>
+        <p>تابع طلباتك ومبيعاتك وعملاءك في أي وقت وأي مكان مع تطبيق مثري المتاح على iOS وAndroid</p>
+        <ul class="app-features">
+          <li>📊 لوحة تحكم ذكية</li>
+          <li>🔔 إشعارات فورية للطلبات</li>
+          <li>💬 تواصل مباشر مع العملاء</li>
+          <li>📦 تتبع المخزون والشحن</li>
+        </ul>
+        <div class="app-btns">
+          <a href="https://play.google.com/store/apps/details?id=com.al7osam.muthri" target="_blank" class="store-btn">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="24"><path d="M3.18 23.76c.3.17.65.2.98.1L15.93 12 3.18 0 c-.33-.1-.68-.07-.98.1-.6.34-.97 1-.97 1.72v20.24c0 .72.37 1.38.97 1.7z" opacity=".8"/><path d="M19.8 9.67l-3.08-1.77L13.5 12l3.22 4.1 3.08-1.77c.88-.5.88-1.82 0-2.32-.02.05-.02.05 0 0z"/><path d="M4.16 23.86L13.5 12 4.16.14 3.18 0 c-.33-.1-.68-.07-.98.1v23.76c.3.17.65.2.98.1l.98-.1z" opacity=".5"/></svg>
+            <div><small>حمّل من</small><strong>Google Play</strong></div>
+          </a>
+          <a href="https://apps.apple.com/us/app/muthri-%D9%85%D8%AB%D8%B1%D9%8A/id6757110667" target="_blank" class="store-btn">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="24"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+            <div><small>حمّل من</small><strong>App Store</strong></div>
+          </a>
+        </div>
+      </div>
+      <div class="app-visual reveal-r">
+        <img src="https://muthri.com/assets/images/mobilee0.webp" alt="تطبيق مثري" class="app-img" onerror="this.parentElement.classList.add('no-img')" />
+        <div class="app-img-glow"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="cta-band">
+  <div class="ctab-orb1"></div>
+  <div class="ctab-orb2"></div>
+  <div class="container">
+    <div class="ctab-inner reveal">
+      <h2>جاهز تبدأ رحلتك مع مثري؟</h2>
+      <p>انضم لمئات رواد الأعمال الذين أطلقوا متاجرهم بنجاح في السوق السعودي</p>
+      <div class="ctab-actions">
+        <button onclick="openModal()" class="btn-cta btn-cta-xl">
+          أنشئ متجرك الآن مجاناً
+          <svg viewBox="0 0 24 24" fill="none" width="20"><path d="M5 12H19M12 5L19 12L12 19" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+        </button>
+        <a href="https://wa.me/966555082489" target="_blank" class="btn-wa-xl">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="22"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          تواصل عبر واتساب
+        </a>
+      </div>
+      <div class="ctab-trust">
+        <span>🔒 بياناتك آمنة ومحمية</span>
+        <span>⚡ إطلاق خلال ٧ أيام</span>
+        <span>🎁 استشارة مجانية</span>
+        <span>✅ ضمان الجودة</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <div class="footer-logo-wrap">
+          <img src="https://muthri.com/assets/images/logo.webp" alt="مثري" class="footer-logo-img"
+               onerror="this.outerHTML='<span class=\'footer-logo-text\'>مثري</span>'" />
+        </div>
+        <p>شريكك الأول في بناء وتنمية متجرك الإلكتروني في السوق السعودي بكل احترافية وكفاءة.</p>
+        <div class="footer-social">
+          <a href="https://wa.me/966555082489" target="_blank" title="واتساب">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </a>
+          <a href="#" title="تويتر / X">𝕏</a>
+          <a href="#" title="انستقرام">◎</a>
+          <a href="#" title="سناب">👻</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>الخدمات</h5>
+        <ul>
+          <li><a href="#services">تصميم المتاجر</a></li>
+          <li><a href="#services">التسويق الرقمي</a></li>
+          <li><a href="#services">إدارة المنصات</a></li>
+          <li><a href="#services">الدعم الفني</a></li>
+          <li><a href="#services">التحليلات</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>الشركة</h5>
+        <ul>
+          <li><a href="#">من نحن</a></li>
+          <li><a href="#pricing">الباقات والأسعار</a></li>
+          <li><a href="#app">التطبيق</a></li>
+          <li><a href="#">المدونة</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>تواصل معنا</h5>
+        <ul>
+          <li><a href="mailto:info@muthri.com">info@muthri.com</a></li>
+          <li><a href="https://wa.me/966555082489" target="_blank">+966 555 082 489</a></li>
+          <li>المملكة العربية السعودية</li>
+        </ul>
+        <a href="https://wa.me/966555082489" target="_blank" class="footer-wa-btn">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="16"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          تواصل الآن
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© ٢٠٢٥ مثري. جميع الحقوق محفوظة.</p>
+      <div>
+        <a href="#">سياسة الخصوصية</a>
+        <a href="#">الشروط والأحكام</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING WA BUTTON -->
+<a href="https://wa.me/966555082489" target="_blank" class="wa-float" title="تواصل معنا عبر واتساب">
+  <svg viewBox="0 0 24 24" fill="currentColor" width="28"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  <span class="wa-float-label">تواصل معنا</span>
+</a>
+
+<script src="js/main.js"></script>
+</body>
+</html>
